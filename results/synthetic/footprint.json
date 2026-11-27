@@ -1,0 +1,22 @@
+{
+  "n_docs": 1260,
+  "n_chunks": 1260,
+  "bm25_index_mb": 0.24642658233642578,
+  "dense_index_mb": 2.7873401641845703,
+  "raw_embeddings_mb": 2.4609375,
+  "index_disk_mb": 4.061513900756836,
+  "index_build_rss_delta_mb": 0.0,
+  "dense_backend": "hnsw",
+  "build_s": {
+    "chunking_s": 0.0313045369999827,
+    "bm25_build_s": 0.043268334999993385,
+    "embed_s": 0.6738916680000102,
+    "hnsw_build_s": 0.15491052699997
+  },
+  "model_mb": {
+    "reranker": null,
+    "generator": null,
+    "nli": null,
+    "embedder": null
+  }
+}

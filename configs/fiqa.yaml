@@ -1,0 +1,9 @@
+# Alternative: BEIR/FiQA-2018 (57,638 docs, 6,648 judged queries over train+dev+test).
+inherit: scifact_50k.yaml
+name: fiqa
+output_dir: results/fiqa
+data:
+  source: beir
+  name: fiqa
+  qrel_splits: [train, dev, test]
+  distractors: []

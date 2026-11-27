@@ -1,0 +1,1117 @@
+{
+  "retrieval": {
+    "n_queries": 384,
+    "table": {
+      "bm25": {
+        "recall@1": {
+          "mean": 0.7291666666666666,
+          "lo": 0.6848958333333334,
+          "hi": 0.7708984375
+        },
+        "recall@5": {
+          "mean": 0.7317708333333334,
+          "lo": 0.6875,
+          "hi": 0.7760416666666666
+        },
+        "recall@10": {
+          "mean": 0.734375,
+          "lo": 0.6901041666666666,
+          "hi": 0.7761067708333332
+        },
+        "recall@20": {
+          "mean": 0.7473958333333334,
+          "lo": 0.703125,
+          "hi": 0.7865234375
+        },
+        "recall@50": {
+          "mean": 0.7604166666666666,
+          "lo": 0.71875,
+          "hi": 0.7994791666666666
+        },
+        "recall@100": {
+          "mean": 0.7890625,
+          "lo": 0.7473958333333334,
+          "hi": 0.828125
+        },
+        "mrr@10": {
+          "mean": 0.7301432291666666,
+          "lo": 0.687158203125,
+          "hi": 0.7737630208333334
+        },
+        "ndcg@10": {
+          "mean": 0.7311097433199456,
+          "lo": 0.6883124966267953,
+          "hi": 0.7742590231166294
+        }
+      },
+      "dense": {
+        "recall@1": {
+          "mean": 0.734375,
+          "lo": 0.6901041666666666,
+          "hi": 0.7786458333333334
+        },
+        "recall@5": {
+          "mean": 0.8255208333333334,
+          "lo": 0.7890625,
+          "hi": 0.859375
+        },
+        "recall@10": {
+          "mean": 0.8671875,
+          "lo": 0.8333333333333334,
+          "hi": 0.8984375
+        },
+        "recall@20": {
+          "mean": 0.8984375,
+          "lo": 0.8697916666666666,
+          "hi": 0.9270833333333334
+        },
+        "recall@50": {
+          "mean": 0.921875,
+          "lo": 0.8932291666666666,
+          "hi": 0.9453125
+        },
+        "recall@100": {
+          "mean": 0.9427083333333334,
+          "lo": 0.9166666666666666,
+          "hi": 0.9635416666666666
+        },
+        "mrr@10": {
+          "mean": 0.7759775958994709,
+          "lo": 0.7381665684937169,
+          "hi": 0.8115332289599867
+        },
+        "ndcg@10": {
+          "mean": 0.79775012756799,
+          "lo": 0.7617937267205427,
+          "hi": 0.8309558038587905
+        }
+      },
+      "hybrid_rrf": {
+        "recall@1": {
+          "mean": 0.7369791666666666,
+          "lo": 0.6927083333333334,
+          "hi": 0.7786458333333334
+        },
+        "recall@5": {
+          "mean": 0.7578125,
+          "lo": 0.7161458333333334,
+          "hi": 0.796875
+        },
+        "recall@10": {
+          "mean": 0.7734375,
+          "lo": 0.7317708333333334,
+          "hi": 0.8125
+        },
+        "recall@20": {
+          "mean": 0.7838541666666666,
+          "lo": 0.7421875,
+          "hi": 0.8203125
+        },
+        "recall@50": {
+          "mean": 0.8828125,
+          "lo": 0.8515625,
+          "hi": 0.9140625
+        },
+        "recall@100": {
+          "mean": 0.9244791666666666,
+          "lo": 0.8958333333333334,
+          "hi": 0.9479166666666666
+        },
+        "mrr@10": {
+          "mean": 0.7471168154761904,
+          "lo": 0.7053815569196428,
+          "hi": 0.7868319072420634
+        },
+        "ndcg@10": {
+          "mean": 0.753299866448152,
+          "lo": 0.7126448934372769,
+          "hi": 0.7920502787561655
+        }
+      },
+      "hybrid_linear": {
+        "recall@1": {
+          "mean": 0.7630208333333334,
+          "lo": 0.7213541666666666,
+          "hi": 0.8021484375
+        },
+        "recall@5": {
+          "mean": 0.8229166666666666,
+          "lo": 0.7864583333333334,
+          "hi": 0.8567708333333334
+        },
+        "recall@10": {
+          "mean": 0.8541666666666666,
+          "lo": 0.8203125,
+          "hi": 0.8854166666666666
+        },
+        "recall@20": {
+          "mean": 0.8828125,
+          "lo": 0.8515625,
+          "hi": 0.9114583333333334
+        },
+        "recall@50": {
+          "mean": 0.9114583333333334,
+          "lo": 0.8828125,
+          "hi": 0.9375
+        },
+        "recall@100": {
+          "mean": 0.9296875,
+          "lo": 0.9036458333333334,
+          "hi": 0.9505208333333334
+        },
+        "mrr@10": {
+          "mean": 0.7911654679232805,
+          "lo": 0.7538487671544313,
+          "hi": 0.8266692760003307
+        },
+        "ndcg@10": {
+          "mean": 0.806134006170686,
+          "lo": 0.7701893847937542,
+          "hi": 0.8394833347491464
+        }
+      },
+      "hybrid_rerank": {
+        "recall@1": {
+          "mean": 0.7682291666666666,
+          "lo": 0.7265625,
+          "hi": 0.8072916666666666
+        },
+        "recall@5": {
+          "mean": 0.8229166666666666,
+          "lo": 0.7864583333333334,
+          "hi": 0.8567708333333334
+        },
+        "recall@10": {
+          "mean": 0.8541666666666666,
+          "lo": 0.8203125,
+          "hi": 0.8854166666666666
+        },
+        "recall@20": {
+          "mean": 0.8854166666666666,
+          "lo": 0.8541666666666666,
+          "hi": 0.9141276041666666
+        },
+        "recall@50": {
+          "mean": 0.9114583333333334,
+          "lo": 0.8828125,
+          "hi": 0.9375
+        },
+        "recall@100": {
+          "mean": 0.9114583333333334,
+          "lo": 0.8828125,
+          "hi": 0.9375
+        },
+        "mrr@10": {
+          "mean": 0.7939401455026456,
+          "lo": 0.7558965257109788,
+          "hi": 0.8293906560019841
+        },
+        "ndcg@10": {
+          "mean": 0.808221914131504,
+          "lo": 0.7715506703582475,
+          "hi": 0.8415190769133524
+        }
+      }
+    },
+    "ndcg10_relative_gain_pct": {
+      "bm25_vs_dense": {
+        "mean": -8.353541033105612,
+        "lo": -11.52612270483995,
+        "hi": -5.194343709525927
+      },
+      "bm25_vs_hybrid_rrf": {
+        "mean": -2.9457224296127817,
+        "lo": -4.701302489128555,
+        "hi": -1.4920289321986724
+      },
+      "bm25_vs_hybrid_linear": {
+        "mean": -9.306673862714481,
+        "lo": -12.09713340010824,
+        "hi": -6.721306019812983
+      },
+      "bm25_vs_hybrid_rerank": {
+        "mean": -9.540965106646645,
+        "lo": -12.333312287051259,
+        "hi": -6.87227979708406
+      },
+      "dense_vs_bm25": {
+        "mean": 9.114963226373185,
+        "lo": 5.478938613599044,
+        "hi": 13.027713273995614
+      },
+      "dense_vs_hybrid_rrf": {
+        "mean": 5.90073928055017,
+        "lo": 2.8886033193848935,
+        "hi": 9.163899351285032
+      },
+      "dense_vs_hybrid_linear": {
+        "mean": -1.0400105365262073,
+        "lo": -2.5964458596243243,
+        "hi": 0.26602750987951396
+      },
+      "dense_vs_hybrid_rerank": {
+        "mean": -1.2956573411854007,
+        "lo": -2.8574693350925258,
+        "hi": 0.11393862225675798
+      },
+      "hybrid_rrf_vs_bm25": {
+        "mean": 3.035128902460212,
+        "lo": 1.5146276270892083,
+        "hi": 4.933228499037783
+      },
+      "hybrid_rrf_vs_dense": {
+        "mean": -5.571952868920062,
+        "lo": -8.394624413329796,
+        "hi": -2.8075056033802457
+      },
+      "hybrid_rrf_vs_hybrid_linear": {
+        "mean": -6.554014508519226,
+        "lo": -8.81309314274799,
+        "hi": -4.578565320164161
+      },
+      "hybrid_rrf_vs_hybrid_rerank": {
+        "mean": -6.795416793711909,
+        "lo": -9.193635019134918,
+        "hi": -4.721203733165715
+      },
+      "hybrid_linear_vs_bm25": {
+        "mean": 10.261696487596737,
+        "lo": 7.2056178473731585,
+        "hi": 13.76193279152894
+      },
+      "hybrid_linear_vs_dense": {
+        "mean": 1.0509404277069734,
+        "lo": -0.26532063825449526,
+        "hi": 2.6656582563504356
+      },
+      "hybrid_linear_vs_hybrid_rrf": {
+        "mean": 7.013692962890031,
+        "lo": 4.79825665004001,
+        "hi": 9.664866902877957
+      },
+      "hybrid_linear_vs_hybrid_rerank": {
+        "mean": -0.2583335002814978,
+        "lo": -0.6270661044166308,
+        "hi": -0.007354218162946935
+      },
+      "hybrid_rerank_vs_bm25": {
+        "mean": 10.547277138093461,
+        "lo": 7.379413768640708,
+        "hi": 14.068414887164543
+      },
+      "hybrid_rerank_vs_dense": {
+        "mean": 1.3126649813818445,
+        "lo": -0.11380788463899896,
+        "hi": 2.9415224371460114
+      },
+      "hybrid_rerank_vs_hybrid_rrf": {
+        "mean": 7.29086120011044,
+        "lo": 4.955146404885425,
+        "hi": 10.12443920819585
+      },
+      "hybrid_rerank_vs_hybrid_linear": {
+        "mean": 0.25900259073997617,
+        "lo": 0.007354759047974671,
+        "hi": 0.631023039485822
+      }
+    }
+  },
+  "abstention": {
+    "n": 480,
+    "n_unanswerable": 96,
+    "n_good": 316,
+    "n_bad": 164,
+    "auroc_unanswerable": {
+      "mean": 0.8727484809027778,
+      "lo": 0.8451807105419081,
+      "hi": 0.8981324204860822
+    },
+    "auroc_ungrounded": {
+      "mean": 0.9391208706390861,
+      "lo": 0.91743091454444,
+      "hi": 0.9588665028573039
+    },
+    "auroc_by_feature": {
+      "rerank_relevance": 0.9392945353504168,
+      "rerank_margin": 0.9430379746835443,
+      "token_entropy": 0.9391208706390861
+    },
+    "aurc": {
+      "mean": 0.08383733776620458,
+      "lo": 0.06521216732777539,
+      "hi": 0.10710268766696754
+    },
+    "ece_raw": {
+      "mean": 0.15901224429189015,
+      "lo": 0.13600076990596766,
+      "hi": 0.18351301272654214
+    },
+    "ece_platt": {
+      "mean": 0.05069577374817728,
+      "lo": 0.03319377438653216,
+      "hi": 0.07774059792887211
+    },
+    "conformal": {
+      "far": {
+        "0.05": {
+          "mode": "far",
+          "alpha": 0.05,
+          "threshold": 0.47340473233670877,
+          "strict": true,
+          "n_cal": 480,
+          "n_ref": 150,
+          "answer_rate": 0.5833333333333334,
+          "coverage_good": 0.8860759493670886,
+          "far_bad": 0.0,
+          "selective_risk": 0.0,
+          "joint_false_answer": 0.0,
+          "ci": {
+            "answer_rate": {
+              "mean": 0.5833333333333334,
+              "lo": 0.5395833333333333,
+              "hi": 0.6291666666666667
+            },
+            "coverage_good": {
+              "mean": 0.8860759493670886,
+              "lo": 0.8517319629591941,
+              "hi": 0.9213882722900482
+            },
+            "far_bad": {
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "selective_risk": {
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "target_met": true,
+          "target_consistent_with_ci": true
+        },
+        "0.10": {
+          "mode": "far",
+          "alpha": 0.1,
+          "threshold": 0.47340473233670877,
+          "strict": true,
+          "n_cal": 480,
+          "n_ref": 150,
+          "answer_rate": 0.5833333333333334,
+          "coverage_good": 0.8860759493670886,
+          "far_bad": 0.0,
+          "selective_risk": 0.0,
+          "joint_false_answer": 0.0,
+          "ci": {
+            "answer_rate": {
+              "mean": 0.5833333333333334,
+              "lo": 0.5395833333333333,
+              "hi": 0.6291666666666667
+            },
+            "coverage_good": {
+              "mean": 0.8860759493670886,
+              "lo": 0.8517319629591941,
+              "hi": 0.9213882722900482
+            },
+            "far_bad": {
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "selective_risk": {
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "target_met": true,
+          "target_consistent_with_ci": true
+        },
+        "0.15": {
+          "mode": "far",
+          "alpha": 0.15,
+          "threshold": 0.6683821627202998,
+          "strict": true,
+          "n_cal": 480,
+          "n_ref": 150,
+          "answer_rate": 0.6520833333333333,
+          "coverage_good": 0.8987341772151899,
+          "far_bad": 0.17682926829268292,
+          "selective_risk": 0.0926517571884984,
+          "joint_false_answer": 0.06041666666666667,
+          "ci": {
+            "answer_rate": {
+              "mean": 0.6520833333333333,
+              "lo": 0.6125,
+              "hi": 0.6958333333333333
+            },
+            "coverage_good": {
+              "mean": 0.8987341772151899,
+              "lo": 0.8643504397601688,
+              "hi": 0.9315999574710755
+            },
+            "far_bad": {
+              "mean": 0.17682926829268292,
+              "lo": 0.12119386637458929,
+              "hi": 0.2381087662337662
+            },
+            "selective_risk": {
+              "mean": 0.0926517571884984,
+              "lo": 0.06129032258064516,
+              "hi": 0.12624816340641293
+            }
+          },
+          "target_met": false,
+          "target_consistent_with_ci": true
+        }
+      },
+      "coverage": {
+        "0.05": {
+          "mode": "coverage",
+          "alpha": 0.05,
+          "threshold": 0.6683821627202999,
+          "strict": false,
+          "n_cal": 480,
+          "n_ref": 330,
+          "answer_rate": 1.0,
+          "coverage_good": 1.0,
+          "far_bad": 1.0,
+          "selective_risk": 0.3416666666666667,
+          "joint_false_answer": 0.3416666666666667,
+          "ci": {
+            "answer_rate": {
+              "mean": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "coverage_good": {
+              "mean": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "far_bad": {
+              "mean": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "selective_risk": {
+              "mean": 0.3416666666666667,
+              "lo": 0.29791666666666666,
+              "hi": 0.38333333333333336
+            }
+          },
+          "target_met": true,
+          "target_consistent_with_ci": true
+        },
+        "0.10": {
+          "mode": "coverage",
+          "alpha": 0.1,
+          "threshold": 0.6683821627202999,
+          "strict": false,
+          "n_cal": 480,
+          "n_ref": 330,
+          "answer_rate": 1.0,
+          "coverage_good": 1.0,
+          "far_bad": 1.0,
+          "selective_risk": 0.3416666666666667,
+          "joint_false_answer": 0.3416666666666667,
+          "ci": {
+            "answer_rate": {
+              "mean": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "coverage_good": {
+              "mean": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "far_bad": {
+              "mean": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "selective_risk": {
+              "mean": 0.3416666666666667,
+              "lo": 0.29791666666666666,
+              "hi": 0.38333333333333336
+            }
+          },
+          "target_met": true,
+          "target_consistent_with_ci": true
+        },
+        "0.15": {
+          "mode": "coverage",
+          "alpha": 0.15,
+          "threshold": 0.17173728639573993,
+          "strict": false,
+          "n_cal": 480,
+          "n_ref": 330,
+          "answer_rate": 0.5708333333333333,
+          "coverage_good": 0.8670886075949367,
+          "far_bad": 0.0,
+          "selective_risk": 0.0,
+          "joint_false_answer": 0.0,
+          "ci": {
+            "answer_rate": {
+              "mean": 0.5708333333333333,
+              "lo": 0.5291666666666667,
+              "hi": 0.6166666666666667
+            },
+            "coverage_good": {
+              "mean": 0.8670886075949367,
+              "lo": 0.830183962264151,
+              "hi": 0.9039101401721209
+            },
+            "far_bad": {
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "selective_risk": {
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "target_met": true,
+          "target_consistent_with_ci": true
+        }
+      },
+      "risk": {
+        "0.05": {
+          "mode": "risk",
+          "alpha": 0.05,
+          "threshold": 0.47200000000000003,
+          "strict": false,
+          "n_cal": 480,
+          "n_ref": 480,
+          "answer_rate": 0.5833333333333334,
+          "coverage_good": 0.8860759493670886,
+          "far_bad": 0.0,
+          "selective_risk": 0.0,
+          "joint_false_answer": 0.0,
+          "ci": {
+            "answer_rate": {
+              "mean": 0.5833333333333334,
+              "lo": 0.5395833333333333,
+              "hi": 0.6291666666666667
+            },
+            "coverage_good": {
+              "mean": 0.8860759493670886,
+              "lo": 0.8517319629591941,
+              "hi": 0.9213882722900482
+            },
+            "far_bad": {
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "selective_risk": {
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "target_met": true,
+          "target_consistent_with_ci": true
+        },
+        "0.10": {
+          "mode": "risk",
+          "alpha": 0.1,
+          "threshold": 0.668,
+          "strict": false,
+          "n_cal": 480,
+          "n_ref": 480,
+          "answer_rate": 0.6520833333333333,
+          "coverage_good": 0.8987341772151899,
+          "far_bad": 0.17682926829268292,
+          "selective_risk": 0.0926517571884984,
+          "joint_false_answer": 0.06041666666666667,
+          "ci": {
+            "answer_rate": {
+              "mean": 0.6520833333333333,
+              "lo": 0.6125,
+              "hi": 0.6958333333333333
+            },
+            "coverage_good": {
+              "mean": 0.8987341772151899,
+              "lo": 0.8643504397601688,
+              "hi": 0.9315999574710755
+            },
+            "far_bad": {
+              "mean": 0.17682926829268292,
+              "lo": 0.12119386637458929,
+              "hi": 0.2381087662337662
+            },
+            "selective_risk": {
+              "mean": 0.0926517571884984,
+              "lo": 0.06129032258064516,
+              "hi": 0.12624816340641293
+            }
+          },
+          "target_met": true,
+          "target_consistent_with_ci": true
+        },
+        "0.15": {
+          "mode": "risk",
+          "alpha": 0.15,
+          "threshold": 0.668,
+          "strict": false,
+          "n_cal": 480,
+          "n_ref": 480,
+          "answer_rate": 0.6520833333333333,
+          "coverage_good": 0.8987341772151899,
+          "far_bad": 0.17682926829268292,
+          "selective_risk": 0.0926517571884984,
+          "joint_false_answer": 0.06041666666666667,
+          "ci": {
+            "answer_rate": {
+              "mean": 0.6520833333333333,
+              "lo": 0.6125,
+              "hi": 0.6958333333333333
+            },
+            "coverage_good": {
+              "mean": 0.8987341772151899,
+              "lo": 0.8643504397601688,
+              "hi": 0.9315999574710755
+            },
+            "far_bad": {
+              "mean": 0.17682926829268292,
+              "lo": 0.12119386637458929,
+              "hi": 0.2381087662337662
+            },
+            "selective_risk": {
+              "mean": 0.0926517571884984,
+              "lo": 0.06129032258064516,
+              "hi": 0.12624816340641293
+            }
+          },
+          "target_met": true,
+          "target_consistent_with_ci": true
+        }
+      }
+    }
+  },
+  "resplit": {
+    "n_trials": 200,
+    "n_cal": 480,
+    "n_pool": 960,
+    "results": {
+      "far@0.05": {
+        "mean_coverage_good": 0.877941482025244,
+        "mean_far_bad": 0.0,
+        "mean_selective_risk": 0.0,
+        "frac_trials_risk_le_alpha": 1.0,
+        "std_far_bad": 0.0,
+        "std_coverage_good": 0.012978065151989713
+      },
+      "far@0.10": {
+        "mean_coverage_good": 0.877465068780262,
+        "mean_far_bad": 0.0,
+        "mean_selective_risk": 0.0,
+        "frac_trials_risk_le_alpha": 1.0,
+        "std_far_bad": 0.0,
+        "std_coverage_good": 0.01270095210876878
+      },
+      "far@0.15": {
+        "mean_coverage_good": 0.8806014141151954,
+        "mean_far_bad": 0.04901511143523189,
+        "mean_selective_risk": 0.02438494099210566,
+        "frac_trials_risk_le_alpha": 1.0,
+        "std_far_bad": 0.0829566701964682,
+        "std_coverage_good": 0.014411125854638697
+      },
+      "coverage@0.05": {
+        "mean_coverage_good": 1.0,
+        "mean_far_bad": 1.0,
+        "mean_selective_risk": 0.3266875,
+        "frac_trials_risk_le_alpha": 0.0,
+        "std_far_bad": 0.0,
+        "std_coverage_good": 0.0
+      },
+      "coverage@0.10": {
+        "mean_coverage_good": 0.9672933522059581,
+        "mean_far_bad": 0.7854381331571109,
+        "mean_selective_risk": 0.2621273959888677,
+        "frac_trials_risk_le_alpha": 0.195,
+        "std_far_bad": 0.3681841893753401,
+        "std_coverage_good": 0.05618383132168502
+      },
+      "coverage@0.15": {
+        "mean_coverage_good": 0.8676738110282333,
+        "mean_far_bad": 0.001404575112630107,
+        "mean_selective_risk": 0.0007183547211417721,
+        "frac_trials_risk_le_alpha": 1.0,
+        "std_far_bad": 0.014030326419919218,
+        "std_coverage_good": 0.016048207558504706
+      },
+      "risk@0.05": {
+        "mean_coverage_good": 0.8784059286419751,
+        "mean_far_bad": 0.0,
+        "mean_selective_risk": 0.0,
+        "frac_trials_risk_le_alpha": 1.0,
+        "std_far_bad": 0.0,
+        "std_coverage_good": 0.01340470964927768
+      },
+      "risk@0.10": {
+        "mean_coverage_good": 0.8814025228627921,
+        "mean_far_bad": 0.07319987101046564,
+        "mean_selective_risk": 0.037384016161487434,
+        "frac_trials_risk_le_alpha": 0.975,
+        "std_far_bad": 0.08737875793627642,
+        "std_coverage_good": 0.013650813594417853
+      },
+      "risk@0.15": {
+        "mean_coverage_good": 0.8883276732849614,
+        "mean_far_bad": 0.15737975581177635,
+        "mean_selective_risk": 0.07926944316289143,
+        "frac_trials_risk_le_alpha": 1.0,
+        "std_far_bad": 0.020595036011113087,
+        "std_coverage_good": 0.012423483517500033
+      }
+    }
+  },
+  "generation": {
+    "n": 384,
+    "citation_precision": {
+      "mean": 0.7630208333333334,
+      "lo": 0.72265625,
+      "hi": 0.8033854166666666
+    },
+    "citation_recall": {
+      "mean": 0.9335443037974683,
+      "lo": 0.9018987341772152,
+      "hi": 0.9589398734177215
+    },
+    "nli_faithfulness": {
+      "mean": 1.0,
+      "lo": 1.0,
+      "hi": 1.0
+    },
+    "p_entail": {
+      "mean": 1.0,
+      "lo": 1.0,
+      "hi": 1.0
+    },
+    "by_mode_at_alpha": {
+      "far": {
+        "answered": 280,
+        "nli_faithfulness_answered": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "citation_precision_answered": {
+          "mean": 0.9928571428571429,
+          "lo": 0.9857142857142858,
+          "hi": 0.9982142857142857
+        }
+      },
+      "coverage": {
+        "answered": 384,
+        "nli_faithfulness_answered": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "citation_precision_answered": {
+          "mean": 0.7630208333333334,
+          "lo": 0.72265625,
+          "hi": 0.8033854166666666
+        }
+      },
+      "risk": {
+        "answered": 299,
+        "nli_faithfulness_answered": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "citation_precision_answered": {
+          "mean": 0.9364548494983278,
+          "lo": 0.9080267558528428,
+          "hi": 0.9615384615384616
+        }
+      }
+    }
+  },
+  "errors": {
+    "abstainer": {
+      "mode": "far",
+      "alpha": 0.1,
+      "threshold": 0.47340473233670877,
+      "strict": true,
+      "n_cal": 480,
+      "n_ref": 150
+    },
+    "counts": {
+      "retrieval_miss": 34,
+      "rerank_loss": 34,
+      "unanswerable_answered": 0,
+      "evidence_missing_answered": 0,
+      "over_abstention": 36,
+      "correct_abstention": 164,
+      "grounded_answered": 280
+    },
+    "examples": {
+      "retrieval_miss": [
+        {
+          "qid": "q1022",
+          "question": "What is the melting point of juusilro?",
+          "score": 0.47340473233670877,
+          "answer": "The melting point of siljurtuk is 57 units.",
+          "top_doc": "d1029",
+          "gold": [
+            "d1006"
+          ]
+        },
+        {
+          "qid": "q1098",
+          "question": "What is the melting point of zenquifen?",
+          "score": 0.47340473233670877,
+          "answer": "Properties of zenquami The melting point of zenquami is 347 units.",
+          "top_doc": "d1363",
+          "gold": [
+            "d638"
+          ]
+        },
+        {
+          "qid": "q1135",
+          "question": "What is the melting point of dexnrhom?",
+          "score": 0.47340473233670877,
+          "answer": "Properties of dexroro The melting point of dexroro is 481 units.",
+          "top_doc": "d1336",
+          "gold": [
+            "d695"
+          ]
+        },
+        {
+          "qid": "q116",
+          "question": "What is the melting point of tukinor?",
+          "score": 0.47340473233670877,
+          "answer": "The melting point of siljurtuk is 57 units.",
+          "top_doc": "d1029",
+          "gold": [
+            "d861"
+          ]
+        },
+        {
+          "qid": "q119",
+          "question": "What is the melting point of kzenro?",
+          "score": 0.47340473233670877,
+          "answer": "The melting point of vuquata is 257 units.",
+          "top_doc": "d421",
+          "gold": [
+            "d189"
+          ]
+        }
+      ],
+      "rerank_loss": [
+        {
+          "qid": "q1007",
+          "question": "What is the melting point of kifenbra?",
+          "score": 0.47340473233670877,
+          "answer": "The melting point of lorobra is 281 units.",
+          "top_doc": "d1470",
+          "gold": [
+            "d119"
+          ]
+        },
+        {
+          "qid": "q226",
+          "question": "What is the melting point of rovtuk?",
+          "score": 0.47340473233670877,
+          "answer": "The melting point of siljurtuk is 57 units.",
+          "top_doc": "d1029",
+          "gold": [
+            "d1422"
+          ]
+        },
+        {
+          "qid": "q230",
+          "question": "What is the melting point of juruomjur?",
+          "score": 0.47340473233670877,
+          "answer": "The melting point of siljurtuk is 57 units.",
+          "top_doc": "d1029",
+          "gold": [
+            "d1276"
+          ]
+        },
+        {
+          "qid": "q359",
+          "question": "What is the melting point of tikkabra?",
+          "score": 0.47340473233670877,
+          "answer": "The melting point of lorobra is 281 units.",
+          "top_doc": "d1470",
+          "gold": [
+            "d1252"
+          ]
+        },
+        {
+          "qid": "q446",
+          "question": "What is the melting point of tukroal?",
+          "score": 0.47340473233670877,
+          "answer": "The melting point of tukrovu is 214 units.",
+          "top_doc": "d881",
+          "gold": [
+            "d802"
+          ]
+        }
+      ],
+      "unanswerable_answered": [],
+      "evidence_missing_answered": [],
+      "over_abstention": [
+        {
+          "qid": "q1092",
+          "question": "What is the melting point of teklota?",
+          "score": 0.47340473233670877,
+          "answer": "The melting point of tuklota is 215 units.",
+          "top_doc": "d1490",
+          "gold": [
+            "d1490"
+          ]
+        },
+        {
+          "qid": "q262",
+          "question": "What is the melting point of tkhomsil?",
+          "score": 0.47340473233670877,
+          "answer": "The melting point of homsilpri is 258 units.",
+          "top_doc": "d15",
+          "gold": [
+            "d571"
+          ]
+        },
+        {
+          "qid": "q413",
+          "question": "What is the melting point of nortanr?",
+          "score": 0.47340473233670877,
+          "answer": "The melting point of siljurtuk is 57 units.",
+          "top_doc": "d1029",
+          "gold": [
+            "d332"
+          ]
+        },
+        {
+          "qid": "q96",
+          "question": "What is the melting point of galjurori?",
+          "score": 0.47340473233670877,
+          "answer": "Properties of galjurpri The melting point of galjurpri is 858 units.",
+          "top_doc": "d606",
+          "gold": [
+            "d606"
+          ]
+        },
+        {
+          "qid": "q822",
+          "question": "What is the density of miquatak?",
+          "score": 0.6683821627202998,
+          "answer": "The density of quataka is 428 units.",
+          "top_doc": "d1444",
+          "gold": [
+            "d1116"
+          ]
+        }
+      ]
+    }
+  },
+  "latency_ms": {
+    "bm25": {
+      "n": 475,
+      "mean": 0.27921116631755705,
+      "p50": 0.26348599999437283,
+      "p95": 0.35840679997818364,
+      "p99": 0.46079719997351276
+    },
+    "dense_encode": {
+      "n": 475,
+      "mean": 0.31922985473843973,
+      "p50": 0.2880209999602812,
+      "p95": 0.4009518000088974,
+      "p99": 0.8152211799938412
+    },
+    "dense_search": {
+      "n": 475,
+      "mean": 0.19536458105137985,
+      "p50": 0.18580900007236778,
+      "p95": 0.25073599999814167,
+      "p99": 0.2843610800050555
+    },
+    "fusion": {
+      "n": 475,
+      "mean": 0.27855861473869337,
+      "p50": 0.2614720000337911,
+      "p95": 0.3628095000408391,
+      "p99": 0.5261951400143515
+    },
+    "rerank": {
+      "n": 475,
+      "mean": 1.5222455915753879,
+      "p50": 1.4681599999448736,
+      "p95": 1.9498274999477854,
+      "p99": 2.5390420400890426
+    },
+    "generation": {
+      "n": 475,
+      "mean": 0.21618178736413315,
+      "p50": 0.20426300000053743,
+      "p95": 0.29992559998390783,
+      "p99": 0.42532566005320394
+    },
+    "nli": {
+      "n": 475,
+      "mean": 0.12738316842100367,
+      "p50": 0.11624399996890133,
+      "p95": 0.18181890003461368,
+      "p99": 0.3143118399702869
+    },
+    "retrieval (bm25+dense+fusion)": {
+      "n": 475,
+      "mean": 1.07236421684607,
+      "p50": 1.035484999874825,
+      "p95": 1.3156265001043717,
+      "p99": 1.7051996000259346
+    },
+    "end_to_end": {
+      "n": 475,
+      "mean": 2.9381747642065945,
+      "p50": 2.856374999851141,
+      "p95": 3.717751200110796,
+      "p99": 4.709419459863964
+    }
+  },
+  "footprint": {
+    "n_docs": 1260,
+    "n_chunks": 1260,
+    "bm25_index_mb": 0.24642658233642578,
+    "dense_index_mb": 2.7873401641845703,
+    "raw_embeddings_mb": 2.4609375,
+    "index_disk_mb": 4.061513900756836,
+    "index_build_rss_delta_mb": 0.0,
+    "dense_backend": "hnsw",
+    "build_s": {
+      "chunking_s": 0.0313045369999827,
+      "bm25_build_s": 0.043268334999993385,
+      "embed_s": 0.6738916680000102,
+      "hnsw_build_s": 0.15491052699997
+    },
+    "model_mb": {
+      "reranker": null,
+      "generator": null,
+      "nli": null,
+      "embedder": null
+    }
+  },
+  "scorer_weights": {
+    "rerank_relevance": 0.4442855605994254,
+    "rerank_margin": 0.3531592995871386,
+    "token_entropy": 0.20255513981343604,
+    "nli_non_entailment": 0.0,
+    "self_inconsistency": 0.0
+  },
+  "splits": {
+    "val": 240,
+    "cal": 480,
+    "test": 480
+  }
+}

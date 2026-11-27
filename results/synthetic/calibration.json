@@ -1,0 +1,95 @@
+{
+  "scorer": {
+    "rerank_relevance": 0.4442855605994254,
+    "rerank_margin": 0.3531592995871386,
+    "token_entropy": 0.20255513981343604,
+    "nli_non_entailment": 0.0,
+    "self_inconsistency": 0.0
+  },
+  "platt": {
+    "a": 12.146366568044206,
+    "b": -5.603172326301033
+  },
+  "abstainers": {
+    "far": {
+      "0.05": {
+        "mode": "far",
+        "alpha": 0.05,
+        "threshold": 0.47340473233670877,
+        "strict": true,
+        "n_cal": 480,
+        "n_ref": 150
+      },
+      "0.10": {
+        "mode": "far",
+        "alpha": 0.1,
+        "threshold": 0.47340473233670877,
+        "strict": true,
+        "n_cal": 480,
+        "n_ref": 150
+      },
+      "0.15": {
+        "mode": "far",
+        "alpha": 0.15,
+        "threshold": 0.6683821627202998,
+        "strict": true,
+        "n_cal": 480,
+        "n_ref": 150
+      }
+    },
+    "coverage": {
+      "0.05": {
+        "mode": "coverage",
+        "alpha": 0.05,
+        "threshold": 0.6683821627202999,
+        "strict": false,
+        "n_cal": 480,
+        "n_ref": 330
+      },
+      "0.10": {
+        "mode": "coverage",
+        "alpha": 0.1,
+        "threshold": 0.6683821627202999,
+        "strict": false,
+        "n_cal": 480,
+        "n_ref": 330
+      },
+      "0.15": {
+        "mode": "coverage",
+        "alpha": 0.15,
+        "threshold": 0.17173728639573993,
+        "strict": false,
+        "n_cal": 480,
+        "n_ref": 330
+      }
+    },
+    "risk": {
+      "0.05": {
+        "mode": "risk",
+        "alpha": 0.05,
+        "threshold": 0.47200000000000003,
+        "strict": false,
+        "n_cal": 480,
+        "n_ref": 480
+      },
+      "0.10": {
+        "mode": "risk",
+        "alpha": 0.1,
+        "threshold": 0.668,
+        "strict": false,
+        "n_cal": 480,
+        "n_ref": 480
+      },
+      "0.15": {
+        "mode": "risk",
+        "alpha": 0.15,
+        "threshold": 0.668,
+        "strict": false,
+        "n_cal": 480,
+        "n_ref": 480
+      }
+    }
+  },
+  "n_val": 240,
+  "n_cal": 480
+}

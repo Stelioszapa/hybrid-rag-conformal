@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+# data & heavy artifacts
+data/
+results/*/index/
+results/*/records_*.jsonl
+*.faiss
+*.pkl
+.DS_Store
+.idea/
+.vscode/

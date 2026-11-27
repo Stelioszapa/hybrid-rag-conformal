@@ -1,0 +1,93 @@
+# Base configuration. Every other config inherits from this file.
+name: default
+seed: 13
+output_dir: results/default
+progress: true
+
+data:
+  source: synthetic          # synthetic | beir
+  name: null                 # BEIR dataset name (scifact, fiqa, nq, ...)
+  data_dir: data
+  qrel_splits: [train, dev, test]   # official qrels files merged; project splits are re-created below
+  distractors: []            # e.g. [{name: trec-covid, n_docs: 50000}]
+  max_queries: null
+  synthetic: {n_entities: 600, n_queries: 400}
+
+split:                       # query-level, disjoint, deterministic
+  val: 0.2                   # retrieval/reranker tuning + score-weight fitting
+  cal: 0.4                   # conformal calibration ONLY
+  test: 0.4                  # held-out
+  unanswerable_frac: 0.2     # evidence deleted from the corpus for 20% of queries in each split
+
+tuning:                      # validation-only
+  enabled: false
+  apply: true
+  chunk_sizes: [256, 512]
+  rrf_k: [20, 60, 100]
+  linear_alpha: [0.3, 0.5, 0.7]
+
+chunking:
+  strategy: recursive        # recursive | semantic
+  size: 256                  # tokens (whitespace tokens unless `tokenizer` is set)
+  overlap: 32
+  tokenizer: null            # e.g. BAAI/bge-small-en-v1.5 for sub-word token counting
+  semantic_threshold: 0.35
+
+indexing:
+  bm25: {k1: 1.2, b: 0.75}
+  dense:
+    embedder: hashing        # hashing (offline stub) | sentence-transformers
+    dim: 512
+    model: BAAI/bge-small-en-v1.5
+    batch_size: 64
+    backend: hnsw            # hnsw | flat
+    hnsw: {M: 32, ef_construction: 200, ef_search: 128}
+
+retrieval:
+  k_sparse: 100
+  k_dense: 100
+  fusion: rrf                # rrf | linear  (which fused list is reranked)
+  rrf_k: 60
+  rrf_weights: [1.0, 1.0]
+  linear_alpha: 0.5          # weight of the dense list in linear fusion
+  linear_norm: minmax
+  k: 50                      # candidates sent to the reranker
+  k_final: 5                 # k' passages given to the generator
+  store_ranking_depth: 100
+
+reranker:
+  backend: lexical           # lexical (offline stub) | cross-encoder
+  model: BAAI/bge-reranker-base
+  batch_size: 32
+  max_length: 512
+
+generator:
+  backend: extractive        # extractive (offline stub) | seq2seq
+  model: google/flan-t5-base
+  max_new_tokens: 64
+  max_input_tokens: 1024
+  self_consistency: {enabled: false, n: 5, temperature: 0.8}
+
+nli:
+  backend: overlap           # overlap (offline stub) | hf
+  model: cross-encoder/nli-deberta-v3-base
+  batch_size: 16
+  hypothesis: answer         # answer | qa  (qa: "<question> <answer>")
+
+citations:
+  source: nli                # nli (post-hoc attribution) | generator ([n] markers)
+  tau: 0.5
+
+conformal:
+  alphas: [0.05, 0.10, 0.15]
+  modes: [far, coverage, risk]
+  report_mode: far           # operating point used for error analysis
+  weights: learned           # learned (val) | equal
+  l2: 0.01
+  delta: 0.1                 # LTT failure probability
+
+evaluation:
+  ks: [1, 5, 10, 20, 50, 100]
+  bootstrap: {n: 1000, ci: 0.95}
+  resplit_trials: 200
+  latency_warmup: 5

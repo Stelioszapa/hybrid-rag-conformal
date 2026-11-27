@@ -1,0 +1,9 @@
+# Fully offline smoke configuration (stub models). Runs in about a minute on a laptop CPU.
+inherit: default.yaml
+name: synthetic-smoke
+output_dir: results/synthetic
+data:
+  source: synthetic
+  synthetic: {n_entities: 1500, n_queries: 1200, typo_frac: 0.25}
+tuning:
+  enabled: true

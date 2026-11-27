@@ -1,0 +1,135 @@
+{
+  "n_val_queries": 192,
+  "grid": [
+    {
+      "chunk_size": 256,
+      "fusion": "rrf",
+      "rrf_k": 20,
+      "linear_alpha": null,
+      "val_ndcg@10": 0.7450066580591668,
+      "val_recall@50": 0.8854166666666666,
+      "n_chunks": 1260,
+      "index_mb": 3.033766746520996
+    },
+    {
+      "chunk_size": 256,
+      "fusion": "rrf",
+      "rrf_k": 60,
+      "linear_alpha": null,
+      "val_ndcg@10": 0.7289574947929021,
+      "val_recall@50": 0.8854166666666666,
+      "n_chunks": 1260,
+      "index_mb": 3.033766746520996
+    },
+    {
+      "chunk_size": 256,
+      "fusion": "rrf",
+      "rrf_k": 100,
+      "linear_alpha": null,
+      "val_ndcg@10": 0.7284886603420437,
+      "val_recall@50": 0.8854166666666666,
+      "n_chunks": 1260,
+      "index_mb": 3.033766746520996
+    },
+    {
+      "chunk_size": 256,
+      "fusion": "linear",
+      "rrf_k": null,
+      "linear_alpha": 0.3,
+      "val_ndcg@10": 0.7292448759983398,
+      "val_recall@50": 0.875,
+      "n_chunks": 1260,
+      "index_mb": 3.033766746520996
+    },
+    {
+      "chunk_size": 256,
+      "fusion": "linear",
+      "rrf_k": null,
+      "linear_alpha": 0.5,
+      "val_ndcg@10": 0.769004258380671,
+      "val_recall@50": 0.8854166666666666,
+      "n_chunks": 1260,
+      "index_mb": 3.033766746520996
+    },
+    {
+      "chunk_size": 256,
+      "fusion": "linear",
+      "rrf_k": null,
+      "linear_alpha": 0.7,
+      "val_ndcg@10": 0.8031708551478546,
+      "val_recall@50": 0.8958333333333334,
+      "n_chunks": 1260,
+      "index_mb": 3.033766746520996
+    },
+    {
+      "chunk_size": 512,
+      "fusion": "rrf",
+      "rrf_k": 20,
+      "linear_alpha": null,
+      "val_ndcg@10": 0.7450066580591668,
+      "val_recall@50": 0.8854166666666666,
+      "n_chunks": 1260,
+      "index_mb": 3.033766746520996
+    },
+    {
+      "chunk_size": 512,
+      "fusion": "rrf",
+      "rrf_k": 60,
+      "linear_alpha": null,
+      "val_ndcg@10": 0.7289574947929021,
+      "val_recall@50": 0.8854166666666666,
+      "n_chunks": 1260,
+      "index_mb": 3.033766746520996
+    },
+    {
+      "chunk_size": 512,
+      "fusion": "rrf",
+      "rrf_k": 100,
+      "linear_alpha": null,
+      "val_ndcg@10": 0.7284886603420437,
+      "val_recall@50": 0.8854166666666666,
+      "n_chunks": 1260,
+      "index_mb": 3.033766746520996
+    },
+    {
+      "chunk_size": 512,
+      "fusion": "linear",
+      "rrf_k": null,
+      "linear_alpha": 0.3,
+      "val_ndcg@10": 0.7292448759983398,
+      "val_recall@50": 0.875,
+      "n_chunks": 1260,
+      "index_mb": 3.033766746520996
+    },
+    {
+      "chunk_size": 512,
+      "fusion": "linear",
+      "rrf_k": null,
+      "linear_alpha": 0.5,
+      "val_ndcg@10": 0.769004258380671,
+      "val_recall@50": 0.8854166666666666,
+      "n_chunks": 1260,
+      "index_mb": 3.033766746520996
+    },
+    {
+      "chunk_size": 512,
+      "fusion": "linear",
+      "rrf_k": null,
+      "linear_alpha": 0.7,
+      "val_ndcg@10": 0.8031708551478546,
+      "val_recall@50": 0.8958333333333334,
+      "n_chunks": 1260,
+      "index_mb": 3.033766746520996
+    }
+  ],
+  "best": {
+    "chunk_size": 256,
+    "fusion": "linear",
+    "rrf_k": null,
+    "linear_alpha": 0.7,
+    "val_ndcg@10": 0.8031708551478546,
+    "val_recall@50": 0.8958333333333334,
+    "n_chunks": 1260,
+    "index_mb": 3.033766746520996
+  }
+}

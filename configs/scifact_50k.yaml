@@ -1,0 +1,30 @@
+# Main experiment: BEIR/SciFact (official qrels, 1,109 claims over train+test) with 50k distractor
+# abstracts from BEIR/TREC-COVID -> ~55k documents, >= 1,000 queries. Real pretrained models.
+inherit: default.yaml
+name: scifact-50k
+output_dir: results/scifact_50k
+data:
+  source: beir
+  name: scifact
+  data_dir: data
+  qrel_splits: [train, test]
+  distractors:
+    - {name: trec-covid, n_docs: 50000}
+tuning:
+  enabled: true
+  chunk_sizes: [256, 512]
+indexing:
+  dense:
+    embedder: sentence-transformers
+    model: BAAI/bge-base-en-v1.5
+    batch_size: 64
+reranker:
+  backend: cross-encoder
+  model: BAAI/bge-reranker-base
+generator:
+  backend: seq2seq
+  model: google/flan-t5-large
+  self_consistency: {enabled: false}
+nli:
+  backend: hf
+  model: cross-encoder/nli-deberta-v3-base
