@@ -1,11 +1,11 @@
 import copy
 
 import pytest
-from src.data.loaders import Dataset, make_synthetic
-from src.data.splits import SPLITS, LeakageError, apply_splits, assert_no_leakage, make_splits, require_split
 
 from src.conformal.calibration import calibrate_all
 from src.conformal.scores import CompositeScorer
+from src.data.loaders import Dataset, make_synthetic
+from src.data.splits import SPLITS, LeakageError, apply_splits, assert_no_leakage, make_splits, require_split
 from src.evaluation.evaluate import abstention_eval
 from src.evaluation.tuning import tune_retrieval
 

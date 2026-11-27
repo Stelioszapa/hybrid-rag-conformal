@@ -2,10 +2,10 @@ import json
 import math
 
 import numpy as np
-from src.data.splits import SPLITS
 
 from src import workflow as W
 from src.conformal.scores import FEATURE_NAMES
+from src.data.splits import SPLITS
 from src.pipeline import STAGES, SYSTEMS
 
 REQUIRED = {"qid": str, "split": str, "question": str, "answerable": bool, "gold_docs": list, "rankings": dict,
