@@ -10,7 +10,7 @@ dist/
 .coverage
 htmlcov/
 # data & heavy artifacts
-data/
+/data/
 results/*/index/
 results/*/records_*.jsonl
 *.faiss

@@ -1,5 +1,6 @@
 import numpy as np
 import pytest
+from src.data.splits import LeakageError
 
 from src.conformal.calibration import (
     calibrate_all,
@@ -10,7 +11,6 @@ from src.conformal.calibration import (
     ltt_threshold,
 )
 from src.conformal.scores import FEATURE_NAMES, CompositeScorer, PlattCalibrator, feature_vector, fit_weights
-from src.data.splits import LeakageError
 
 
 def test_conformal_quantile_index():
