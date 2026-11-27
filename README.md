@@ -3,6 +3,8 @@
 [![CI](https://github.com/Stelioszapa/hybrid-rag-conformal/actions/workflows/ci.yml/badge.svg)](https://github.com/Stelioszapa/hybrid-rag-conformal/actions)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![license](https://img.shields.io/badge/license-MIT-green)
 
+*Implemented: July 2026 | Published: November 2026*
+
 An end-to-end **Retrieval-Augmented Generation** system for question answering over technical / scientific text that
 **refuses to answer when the evidence is insufficient**, with *distribution-free, finite-sample guarantees* on how
 often it answers without grounding.
@@ -68,7 +70,7 @@ src/
   generation/            generator.py (flan-T5 + entropy / self-consistency), nli.py, citations.py
   conformal/             scores.py (composite score, weight fitting, Platt), calibration.py (far / coverage / LTT)
   evaluation/            metrics.py, evaluate.py, benchmark.py (latency/memory), tuning.py, report.py
-tests/                   75 unit + integration tests
+tests/                   76 unit + integration tests
 scripts/                 download_data.py, update_readme.py
 ```
 
@@ -80,7 +82,7 @@ scripts/                 download_data.py, update_readme.py
 git clone https://github.com/Stelioszapa/hybrid-rag-conformal && cd hybrid-rag-conformal
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"            # core + tests (offline stub models)
-make test                          # 75 tests, ~5 s
+make test                          # 76 tests, ~5 s
 make smoke                         # full pipeline on a synthetic corpus, no downloads, ~30 s
 ```
 
@@ -222,6 +224,33 @@ p-value $\Pr[\mathrm{Bin}(n_t,\alpha)\le k_t]\le\delta$; guarantee holds with pr
 ---
 
 ## 5. Results
+
+### 5.0 Real run: retrieval on SciFact + 50k distractors
+
+Setup: BEIR SciFact (official qrels, 1,109 claims) + 50,000 TREC-COVID abstracts as distractors; 54,933 documents after
+removing the evidence of the 20% unanswerable queries; splits val 222 / cal 444 / test 443. Models: `BAAI/bge-base-en-v1.5`,
+`BAAI/bge-reranker-base`. Chunk size (256 vs 512) and fusion (RRF vs linear, `alpha`) were selected on the **validation split
+only** (picked: 256 tokens, linear fusion, alpha = 0.7). Held-out test split, 354 answerable queries, 95% bootstrap CIs:
+
+| System | Recall@10 | Recall@50 | MRR@10 | nDCG@10 |
+|---|---|---|---|---|
+| BM25 | 0.725 [0.676, 0.770] | 0.820 [0.779, 0.859] | 0.584 [0.536, 0.631] | 0.614 [0.567, 0.660] |
+| Dense (HNSW) | 0.861 [0.827, 0.894] | 0.917 [0.888, 0.944] | 0.691 [0.653, 0.731] | 0.729 [0.693, 0.766] |
+| Hybrid (RRF) | 0.825 [0.786, 0.861] | 0.916 [0.889, 0.943] | 0.673 [0.633, 0.713] | 0.705 [0.666, 0.742] |
+| **Hybrid (linear)** | 0.854 [0.819, 0.888] | 0.920 [0.893, 0.946] | 0.716 [0.676, 0.754] | **0.746 [0.709, 0.781]** |
+| Hybrid + cross-encoder | 0.808 [0.768, 0.848] | 0.920 [0.893, 0.946] | 0.670 [0.626, 0.712] | 0.696 [0.656, 0.735] |
+
+Paired-bootstrap relative nDCG@10 gain of **Hybrid (linear)**: **+21.5% vs BM25** [16.2, 28.2], +2.4% vs dense [0.7, 4.3],
++5.8% vs RRF [3.0, 8.9]. Index: 52,060 chunks, 268 MB on disk (BM25 34 MB + HNSW 166 MB + chunks).
+
+Negative result, reported as measured: the off-the-shelf `bge-reranker-base` cross-encoder *lowered* nDCG@10 on this data
+(-6.7% vs Hybrid linear [-9.9, -3.7]); it is still used as the relevance signal in the abstention score (single-signal AUROC
+for ungrounded-answer detection 0.78).
+
+> The generation, NLI-faithfulness and conformal-abstention tables of the real run are being regenerated after a prompt
+> fix (the first run's generator emitted bare citation markers, which invalidated the entropy/NLI signals). They will be added
+> here with `python scripts/update_readme.py results/scifact_50k`. Everything below the next line is the offline smoke test.
+
 
 > **Read this first.** The block below is the *offline smoke test*: synthetic corpus, deterministic **stub** models
 > (hashing embedder, lexical reranker, extractive generator, token-overlap NLI). It verifies that the whole pipeline,
@@ -409,7 +438,7 @@ raw-embedding sizes, on-disk index size, build-time RSS delta and parameter memo
 ## 7. Testing
 
 ```bash
-pytest                      # 75 tests
+pytest                      # 76 tests
 pytest --cov=src            # coverage
 ```
 
@@ -444,7 +473,7 @@ guards**; record / `metrics.json` / calibration schemas and determinism; CLI (`a
     cross-encoder reranking over 55k scientific documents, improving nDCG@10 by **+X %** over lexical and dense baselines (paired-bootstrap 95 % CI).
   * Formulated a composite non-conformity score (reranker margin, token entropy, NLI entailment) with split conformal prediction to bound the
     false-answer rate at alpha = 0.10, achieving **X %** empirical coverage and **0.XX** AUROC on unanswerable-query rejection.
-  * Profiled p50/p95/p99 latency and index memory per stage, backed by a 75-test `pytest` suite verifying conformal guarantees and split isolation.
+  * Profiled p50/p95/p99 latency and index memory per stage, backed by a 76-test `pytest` suite verifying conformal guarantees and split isolation.
 
 ## References
 
