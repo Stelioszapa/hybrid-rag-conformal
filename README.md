@@ -3,8 +3,6 @@
 [![CI](https://github.com/Stelioszapa/hybrid-rag-conformal/actions/workflows/ci.yml/badge.svg)](https://github.com/Stelioszapa/hybrid-rag-conformal/actions)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![license](https://img.shields.io/badge/license-MIT-green)
 
-*Implemented: July 2026 | Published: November 2026*
-
 An end-to-end **Retrieval-Augmented Generation** system for question answering over technical / scientific text that
 **refuses to answer when the evidence is insufficient**, with *distribution-free, finite-sample guarantees* on how
 often it answers without grounding.
