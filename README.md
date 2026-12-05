@@ -464,17 +464,6 @@ guards**; record / `metrics.json` / calibration schemas and determinism; CLI (`a
 * The `far` guarantee controls $\Pr(\text{answer}\mid\text{ungrounded})$; it is *not* the same as $\Pr(\text{ungrounded}\mid\text{answered})$
   (use `risk` mode for the latter).
 
----
-
-## 9. CV snippet (fill in after your run)
-
-* **Hybrid RAG & Conformal Abstention Engine** | *Python, PyTorch, FAISS, Hugging Face, pytest*
-  * Built an end-to-end hybrid retrieval and question-answering pipeline combining BM25, FAISS-HNSW dense embeddings, Reciprocal Rank Fusion and
-    cross-encoder reranking over 55k scientific documents, improving nDCG@10 by **+X %** over lexical and dense baselines (paired-bootstrap 95 % CI).
-  * Formulated a composite non-conformity score (reranker margin, token entropy, NLI entailment) with split conformal prediction to bound the
-    false-answer rate at alpha = 0.10, achieving **X %** empirical coverage and **0.XX** AUROC on unanswerable-query rejection.
-  * Profiled p50/p95/p99 latency and index memory per stage, backed by a 76-test `pytest` suite verifying conformal guarantees and split isolation.
-
 ## References
 
 Cormack, Clarke & Buettcher (2009) *Reciprocal Rank Fusion*; Thakur et al. (2021) *BEIR*; Wadden et al. (2020) *SciFact*; Vovk, Gammerman & Shafer (2005)
